@@ -25,7 +25,7 @@ Para ver este circuito simplificado en su equivalente sólo con puertas lógicas
 
 ## Nomenclaturas
 
-En España es habitual utilizar el término **báscula** o **biestable** para referirse a los **latches** (literalmente, "pestillos"). A lo largo de este texto se emplearán ambos términos de forma indistinta. Lo importante es tener presente que estos dispositivos pertenecen al grupo de las **memorias asíncronas**.  
+En España es habitual utilizar el término **báscula** o **biestable** para referirse a los **latches** (del inglés literal "pestillos"). A lo largo de este texto se emplearán ambos términos de forma indistinta. Lo importante es tener presente que estos dispositivos pertenecen al grupo de las **memorias asíncronas**.  
 
 ## Memoria tipo D
 
