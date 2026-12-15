@@ -3,8 +3,6 @@
 
 En el diseño de circuitos digitales, los **bucles combinacionales** son secuencias de puertas lógicas donde la salida de una puerta se retroalimenta a su entrada, directa o indirectamente. En el mundo de las FPGAs este tipo de diseño se considera problemático debido a la posibilidad de oscilaciones o estados inestables, sin embargo pueden ser utilizados intencionadamente para crear elementos de memoria, como los **latches** y **flip-flops**.  
 
-Este texto explora la implementación de elementos de memoria utilizando bucles combinacionales. Comienza con la memoria más simple que existe y termina con ejemplos de contadores asíncronos y síncronos.  
-
 ## La Memoria más Simple
 
 La memoria más simple es una puerta OR con una de sus entradas en realimentación con la salida:  
