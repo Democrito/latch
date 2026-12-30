@@ -119,6 +119,8 @@ __Lo que caracteriza una construcción **síncrona** es que todos los flip-flops
 
 Los contadores asíncronos (imagen izquierda) pueden sufrir de retardos de propagación acumulativos ([efecto dominó](https://www.youtube.com/shorts/3rKuj0W0ivU)), lo que limita su velocidad y puede causar problemas en sistemas complejos. La alternativa ideal es una arquitectura **síncrona**, donde todos los elementos de memoria cambian de estado simultáneamente con el mismo flanco de reloj, garantizando un comportamiento más predecible y rápido (síncrono).  
 
+![](https://github.com/Democrito/latch/blob/main/blob/main/assets/domino_async_vs_sync_comprimido.gif)
+
 ## ¿Es Posible Construir un Contador Síncrono con Latches Maestro-Esclavos?
 
 La respuesta es **sí**, y hay muchas técnicas para construir un contador síncrono con latches maestro-esclavos, que como ya sabes se comporta como un flip-flop convencional. El caso más estándar es usar un sumador binario donde cada bit de salida del sumador se memoriza con latches maestro-esclavos, y la salida de los latches maesto-esclavos se realimenta a una de las entradas del sumador. En el otro lado del sumador simplemente sumamos 1. En este caso, los latches maestro-esclavos sólo se encargan de memorizar la salida del sumador. Esto es equivalente a cuando en programación escribimos: a = a + 1; El valor anterior de 'a' le sumamos '1' y lo convierte en el valor actual de 'a' con cada ciclo de programa [software] o cada ciclo de reloj [hardware]. 
